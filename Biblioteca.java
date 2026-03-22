@@ -10,6 +10,7 @@ public class Biblioteca {
     }
 
     public void mostrarLibros() {
+        System.out.println("CATALOGO DE LIBROS:");
         for (int i = 0; i < contador; i++) {
             System.out.println(libros[i].titulo + " - " + libros[i].autor);
         }
