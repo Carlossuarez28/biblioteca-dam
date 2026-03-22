@@ -22,4 +22,8 @@ public class Biblioteca {
         }
     }
 
+    public void devolverLibro(String titulo) {
+        System.out.println("Devuelto: " + titulo);
+    }
+
 }
