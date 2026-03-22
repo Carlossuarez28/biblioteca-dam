@@ -8,4 +8,11 @@ public class Biblioteca {
             contador++;                 // Incrementa el contador
         }
     }
+
+    public void mostrarLibros() {
+        for (int i = 0; i < contador; i++) {
+            System.out.println(libros[i].titulo + " - " + libros[i].autor);
+        }
+    }
+
 }
