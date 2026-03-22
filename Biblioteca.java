@@ -16,4 +16,10 @@ public class Biblioteca {
         }
     }
 
+    public void prestarLibro(int indice) {
+        if (indice >= 0 && indice < contador) {
+            System.out.println("Prestado: " + libros[indice].titulo);
+        }
+    }
+
 }
