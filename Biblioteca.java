@@ -1,4 +1,11 @@
 public class Biblioteca {
     Libro[] libros = new Libro[10]; // Array para almacenar los libros
-    int contador = 0;               // Contador de libros agregados
+    int contador = 0; // Contador de libros agregados
+
+    public void agregarLibro(Libro libro) {
+        if (contador < libros.length) { // Comprueba que hay espacio
+            libros[contador] = libro;   // Añade el libro al array
+            contador++;                 // Incrementa el contador
+        }
+    }
 }
